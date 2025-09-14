@@ -1,0 +1,32 @@
+[
+    ["Mike", "engages in", "gym process", 0],
+    ["gym process", "benefits", "Mike", 0],
+    ["Mike", "has a", "physical system", 0],
+    ["physical system", "includes", "lymphatic system", 0],
+    ["physical system", "includes", "muscular system", 0],
+    ["physical system", "includes", "nervous system", 0],
+    ["physical system", "includes", "respiratory system", 0],
+    ["physical system", "includes", "skeletal system", 0],
+    ["physical system", "includes", "urinary system", 0],
+    ["Mike", "has a", "emotional system", 0],
+    ["Mike", "has a", "intellectual system", 0],
+    ["Mike", "has a", "mental system", 0],
+    ["Mike", "has a", "social system", 0],
+
+    // Timestep 1: Process set up
+    ["Mike", "ensures membership to", "gym", 1],
+    ["Mike", "goes to", "gym", 1],
+
+    // Timestep 2: Process execution
+    ["Mike", "does", "workout", 2],
+    ["workout", "includes", "streches", 2],
+    ["workout", "includes", "cardio", 2],
+    ["workout", "includes", "weight lifting", 2],
+    ["workout", "includes", "cool down", 2],
+    ["workout", "could be", "easy", 2],
+    ["workout", "could be", "difficult", 2],
+
+    // Timestep 3: Clean up
+    ["Mike", "leaves", "gym", 3],
+    ["Mike", "takes", "shower", 3]
+]

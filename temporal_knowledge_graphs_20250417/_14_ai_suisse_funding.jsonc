@@ -1,0 +1,41 @@
+[
+    // Step 0: Global AI Context
+    ["OpenAI", "leads", "US AI Development", 0],
+    ["Trump", "announces", "500B AI Investment", 0],
+    ["Mistral", "leads", "French AI Development", 0],
+    ["Mensch", "leads", "French AI Development", 0],
+    ["Switzerland", "has", "world-class technology", 0],
+    ["Switzerland", "lacks", "bold AI leadership", 0],
+
+    // Step 1: Problem Definition
+    ["Switzerland", "needs", "bold AI leader", 1],
+    ["global AI race", "demands", "Swiss response", 1],
+    ["AI leadership void", "creates", "opportunity", 1],
+    ["opportunity", "requires", "bold action", 1],
+
+    // Step 2: Solution Components
+    ["Michael Anthony Mazourik", "leads", "AI Suisse SA", 2],
+    ["Michael Anthony Mazourik", "commits", "40 year vision", 2],
+    ["Michael Anthony Mazourik", "brings", "Silicon Valley boldness", 2],
+    ["AI Suisse SA", "develops", "IPFT", 2],
+    ["AI Suisse SA", "develops", "AI4Privacy", 2],
+    ["AI Suisse SA", "develops", "HighlighterAI", 2],
+    ["AI Suisse SA", "develops", "Temporal KGs", 2],
+
+    // Step 3: Current Execution
+    ["AI Suisse SA", "serves", "Pinterest", 3],
+    ["AI Suisse SA", "serves", "Deutsche Telekom", 3],
+    ["AI Suisse SA", "serves", "Workday", 3],
+    ["AI Suisse SA", "serves", "Lloyds Banking Group", 3],
+    ["AI Suisse SA", "serves", "Mime", 3],
+    ["AI Suisse SA", "achieves", "600k downloads", 3],
+    ["AI Suisse SA", "raises", "12M pre-seed", 3],
+
+    // Step 4: Future Vision
+    ["AI Suisse SA", "will release", "innovative models", 4],
+    ["AI Suisse SA", "will develop", "new natural language", 4],
+    ["AI Suisse SA", "will build", "SAAS businesses", 4],
+    ["AI Suisse SA", "will create", "IP portfolios", 4],
+    ["AI Suisse SA", "will become", "Swiss AI leader", 4],
+    ["Switzerland", "will have", "bold AI response", 4]
+]

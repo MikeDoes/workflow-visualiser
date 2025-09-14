@@ -1,0 +1,42 @@
+[
+    // Timestep 0: Motivation
+    ["RE Management", "has", "tenant contracts", 0],
+    ["RE Management", "has", "tenant contracts", 0],
+    ["RE Management", "has", "existing contract management process", 0],
+    ["RE Management", "needs", "upgrades", 0],
+    ["upgrades", "improve", "efficiency", 0],
+    ["upgrades", "reduce", "communication confusion", 0],
+    ["upgrades", "do not compromise", "independence", 0],
+    
+    
+    // Timestep 1: Existing Process and Limitations
+    ["existing contract management process", "stores", "tenant contracts", 1],
+    ["existing contract management process", "stored in", "pdf format", 1],
+    ["pdf format", "difficult to", "search", 1],
+    ["pdf format", "difficult to", "share", 1],
+    ["pdf format", "difficult to", "track", 1],
+    ["pdf format", "difficult to", "control permissions", 1],
+
+
+    // Timestep 2: Proposed Upgrade
+    ["RE Management", "has", "new proposed contract management process", 2],
+    ["new proposed contract management process", "stores", "Django", 2],
+    ["Django", "has", "permissions", 2],
+    ["permissions", "include", "groups", 2],
+    ["groups", "can include", "admin", 2],
+    ["groups", "can include", "tenants", 2],
+    ["groups", "can include", "brokers", 2],
+    ["Django", "has", "database", 2],
+    ["database", "forces", "standardisation", 2],
+    ["standardisation", "enables", "automation", 2],
+
+    // Timestep 3: Proposed first action step
+    ["new proposed contract management process", "suggested", "first action step", 3],
+    ["first action step", "required to build ", "confidence", 3],
+    ["confidence", "required to convince to do", "new proposed contract management process", 3],
+    ["first action step", "content", "tenant contracts overview", 3],
+    
+    ["tenant contracts overview", "included functionality", "search with keywords", 3],
+    ["tenant contracts overview", "included functionality", "filter keywords", 3],
+    ["tenant contracts overview", "included functionality", "download existing agreements", 3]
+]

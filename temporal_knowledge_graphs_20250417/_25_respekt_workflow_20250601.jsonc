@@ -1,0 +1,162 @@
+// Motivation 0:
+[
+    ["respekt", "preserves", "planet earth", 0],
+    ["respekt", "engages in", "waste collection", 0],
+    ["respekt", "digitalises", "respekt.live", 0],
+    ["respekt.live", "enhances", "waste collection", 0],
+    ["waste collection", "improves through", "data", 0],
+    ["waste collection", "improves through", "AI", 0],
+    ["data", "empowers and enables insights for", "AI", 0],
+    ["AI", "includes", "route optimisation", 0],
+    ["route optimisation", "reduces", "emissions", 0],
+    ["route optimisation", "reduces", "ineffeciencties", 0],
+    ["respekt.live", "enables", "cooperation for sustainability", 0],
+    ["respekt.live", "enables", "information exchange", 0],
+    ["information exchange", "enables", "stakeholder management", 0],
+    ["stakeholder management", "enables", "employee - human ressources", 0],
+    
+    // Engages in Macro Process:
+    ["waste collection", "sub processes", "bailing-packaging", 1],
+    ["waste collection", "sub processes", "sorting", 1],
+    ["waste collection", "sub processes", "counting", 1],
+    ["waste collection", "sub processes", "transport", 1],
+
+    // Process 1: transport
+    ["entities", "includes", "waste", 2],
+    ["transport", "includes", "entities", 2],
+    ["entities", "includes", "truck", 2],
+    ["entities", "includes", "collection point", 2],
+    ["entities", "includes", "collection center", 2],
+    ["entities", "includes", "driver", 2],
+    
+    // Explaining waste
+    ["waste", "includes", "PET", 3],
+    ["waste", "includes", "Al-Fe", 3],
+    ["waste", "includes", "Glass", 3],
+    ["waste", "includes", "Foil-Paper", 3],
+    ["waste", "has", "units", 3],
+    ["units", "include", "variance", 3],
+
+    // What is the Journey Derivation?
+    ["transport", "engages iterative processes", "journey", 4],
+    
+
+    ["journey", "has", "start event", 4],
+    ["start event", "has", "start location", 4],
+    ["journey", "has", "end event", 4],
+    ["end event", "has", "end location", 4],
+    
+    
+    ["journey", "has", "pickup event", 4],
+    ["pickup event", "has", "collection point", 4],
+    ["journey", "has", "dropoff events", 4],
+    ["dropoff events", "has", "collection center", 4],
+
+    //["journey", "has", "route", 4], "routes"
+    //["start location", "connects in", "routes", 4],
+    ["start location", "usually is", "collection center", 4],
+    //["end location", "connects in","routes" , 4],
+    ["end location", "usually is","collection center" , 4],
+    ["collection point", "connects in", "routes" , 4],
+    ["collection center", "connects in", "routes", 4],
+    ["routes", "has", "drive event", 4],
+
+    // Typical journey from events perspective // Journey, Route and Trip. Wtf is this the difference?
+    ["journey", "looks like a", "typical journey", 5],
+    ["typical journey", "contains 1", "start event", 5],
+    ["typical journey", "contains 1", "drive event", 5],
+    ["typical journey", "contains 2", "pickup event", 5],
+    ["typical journey", "contains 2", "drive event", 5],
+    ["typical journey", "contains 3", "dropoff event", 5],
+    ["typical journey", "contains 3", "drive event", 5],
+    ["typical journey", "contains 4", "pickup event", 5],
+    ["typical journey", "contains 4", "drive event", 5],
+    ["typical journey", "contains 5", "dropoff event", 5],
+    ["typical journey", "contains 5", "drive event", 5],
+    ["typical journey", "contains 6", "pickup event", 5],
+    ["typical journey", "contains 6", "drive event", 5],
+    ["typical journey", "contains 7", "pickup event", 5],
+    ["typical journey", "contains 7", "drive event", 5],
+    ["typical journey", "contains 8", "dropoff event", 5],
+    ["typical journey", "contains 9", "end event", 5],
+
+    // Driver Process POV + journey + trip 
+    //["driver", "enganges", "journey", 6],
+    //["journey", "initialises", "start event", 6],
+    //["start event", "specifies", "truck", 6],
+    //["driver", "goes to a series of", "pickup event", 6],
+    //["driver", "returns to", "collection center", 6],
+    //["driver", "enganges", "end event", 6]
+
+    // respekt.live introdoction
+    ["respekt.live", "has", "user types", 6],
+    ["user types", "has", "driver", 6],
+    ["user types", "has", "collection point", 6],
+    ["user types", "has", "collection center", 6],
+    ["user types", "has", "management-dev", 6],
+    ["user types", "engage at different", "events", 6],
+
+    
+    // Driver + Events
+    ["driver", "engages with events through", "respekt.live", 7],
+    ["driver", "engages", "start event", 7],
+    ["start event", "provides", "journey data", 7],
+    ["journey data", "includes", "routes", 7],
+    ["journey data", "includes", "vehicles", 7],
+    ["journey data", "includes", "units", 7],
+    ["driver", "engages", "drive event", 7],
+    ["drive event", "contains", "no data-actions", 7],
+    ["driver", "engages", "pickup event", 7],
+    ["pickup event", "engages in", "data-actions", 7],
+    ["data-actions", "write down how much they add to the truck", "inventory observation", 7],
+    ["inventory observation", "has", "custom dashboard", 7],
+    ["inventory observation", "has", "fast confirmation", 7],
+    ["fast confirmation", "enabled by pre populated", "units", 7],
+    ["driver", "engages", "dropoff event", 7],
+    ["dropoff event", "contains", "no data-actions", 7],
+    ["driver", "engages", "end event", 7],
+    ["end event", "contains", "no data-actions", 7],
+
+    
+
+    // Collection Point + Events
+    ["respekt.live", "sends", "credentials", 8],
+    ["respekt.live", "sends request", "inventory observation", 8],
+    ["collection point", "responds with", "inventory observation", 8],
+    ["inventory observation", "includes", "units", 8],
+    ["inventory observation", "includes", "coordination data", 8],
+    ["coordination data", "includes", "preferred datetime", 8],
+    ["preferred datetime", "for", "pickup event", 8],
+    ["respekt.live", "sends notification", "collection point", 8],
+    ["collection point", "for", "pickup event", 8],
+
+    // Collection Center
+    ["collection center", "engages", "dropoff event", 9],
+    ["collection center", "confirms", "inventory observation", 9],
+    ["inventory observation", "of", "driver", 9]
+
+
+
+
+    
+
+    
+
+
+
+
+    // Driver Process POV + journey + trip + respekt.live //QR codes, urls, etc... etc...
+
+
+
+    
+    // How does respekt.live engages the views interaction events with respekt.live
+
+
+
+
+    // Micro-process 1.1: Pickup from store
+
+    // Micro-process 1.2: Driving
+    
+]

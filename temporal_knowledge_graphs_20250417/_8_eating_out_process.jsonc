@@ -1,0 +1,27 @@
+[
+    // Timestep 0: Context and Systems
+    ["Michael", "has a", "physical system", 0],
+    ["Michael", "has a", "social system", 0],
+    ["Michael", "has a", "financial system", 0],
+    ["Michael", "engages in", "Eating Out Process", 0],
+    ["Eating Out Process", "affects", "physical system", 0],
+    ["Eating Out Process", "affects", "social system", 0],
+    ["Eating Out Process", "affects", "financial system", 0],
+
+    // Timestep 1: Decision and Arrival
+    ["Michael", "decides to", "eat out", 1],
+    ["Michael", "selects", "eating location", 1],
+    ["Michael", "travels to", "eating location", 1],
+
+    // Timestep 2: Food Selection and Acquisition
+    ["Michael", "selects", "meal", 2],
+    ["Michael", "acquires", "meal", 2],
+
+    // Timestep 3: Payment
+    ["Michael", "pays for", "meal", 3],
+    ["payment", "affects", "financial system", 3],
+
+    // Timestep 4: Consumption
+    ["Michael", "consumes", "meal", 4],
+    ["meal", "fuels", "physical system", 4]
+]

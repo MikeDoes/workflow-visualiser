@@ -1,0 +1,37 @@
+// Technical Workflow: AI4Privacy - Human-Centered Privacy Modes
+[
+    // Step 0: Human-centered paradigm foundation
+    ["User", "interacts with", "Data Pipeline", 0],
+    ["Data Pipeline", "interfaces", "AI4Privacy Library", 0],
+    ["AI4Privacy Library", "exposes", "Privacy Modes", 0],
+    ["Privacy Modes", "include", "Observe", 0],
+    ["Privacy Modes", "include", "Protect", 0],
+    ["Privacy Modes", "include", "Enable", 0],
+
+    // Step 1: Observe
+    ["Observe", "provides", "Metrics and Reporting", 1],
+    ["Metrics and Reporting", "uses", "Unmasked Data Only", 1],
+    ["Observe", "requires", "No Masking", 1],
+    ["Observe", "used in", "Monitoring & Auditing", 1],
+
+    // Step 2: Protect
+    ["Protect", "provides", "Anonymized Data", 2],
+    ["Anonymized Data", "created by", "String Masking Functions", 2],
+    ["String Masking Functions", "include", "Regex-based", 2],
+    ["String Masking Functions", "include", "Rule-based", 2],
+    ["Protect", "requires", "Privacy Masking Logic", 2],
+    ["Protect", "used in", "Generalized Data Sharing", 2],
+
+    // Step 3: Enable
+    ["Enable", "provides", "Reversible Masking", 3],
+    ["Reversible Masking", "requires", "Secure String Management", 3],
+    ["Secure String Management", "enabled by", "KMS or Identity Store", 3],
+    ["Enable", "requires", "Permission and Role Control", 3],
+    ["Enable", "used in", "Trust-based Data Pipelines", 3],
+
+    // Step 4: Integration Points
+    ["AI4Privacy Library", "includes", "mask.py", 4],
+    ["mask.py", "implements", "Protect", 4],
+    ["Future Module", "implements", "Observe", 4],
+    ["Future Module", "implements", "Enable", 4]
+]

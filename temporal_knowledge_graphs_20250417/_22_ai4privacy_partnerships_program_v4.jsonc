@@ -1,0 +1,45 @@
+[
+    // Motivation: Timestep 0 -> Traction + Capital
+    // Entities: Timestep 1 
+    // Introduce the split idea for entreprise: OPII vs. EPII
+    // Introduce the different types of licenses currently
+    
+    
+    ["Ai4Privacy", "produces", "Dataset", 0],
+    ["Dataset", "includes", "License", 0],
+    ["License", "permits", "non-commercial use", 0],
+    ["License", "does not permit", "commercial uses", 0],
+    ["Data Platforms", "hosts", "Dataset", 0],
+    
+    ["Data Platforms", "promote", "Dataset", 1],
+    ["Ai4Privacy", "promotes", "Dataset", 1],
+    ["non-commercial use", "promotes", "Dataset", 1],
+    ["Commercial Entities", "see", "Dataset", 1],
+    ["Commercial Entities", "see", "use-cases", 1],
+    ["Dataset", "enables", "use-cases", 1],
+    ["use-cases", "include", "benchmarking", 1],
+    ["use-cases", "include", "models", 1],
+    ["use-cases", "include", "product integrations that are not related to privacy", 1],
+    ["use-cases", "include", "product integrations that are related to privacy", 1],
+
+    ["Commercial Entities", "inquire about", "License", 2],
+    ["License", "notice the lack of permission for", "commercial uses", 2],
+    ["Commercial Entities", "contact", "Ai4Privacy", 2],
+
+    ["Ai4Privacy", "reviews", "License", 3],
+    ["Ai4Privacy", "starts", "Decision Process for License Choice", 3],
+    ["Ai4Privacy", "clarifies to", "Commercial Entities", 3],
+    ["Ai4Privacy", "proposes", "Commercial License", 3],
+
+    ["Ai4Privacy", "creates", "Licensing Proposal", 4],
+    ["Commercial Entities", "connect with", "Procurement Department", 4],
+
+    ["Ai4Privacy", "signs", "Agreement", 5],
+    ["Commercial Entities", "sign", "Agreement", 5],
+
+    ["Commercial Entities", "pay", "Royalties", 6],
+    ["Ai4Privacy", "receives", "Royalties", 6],
+
+    ["Commercial Entities", "use", "Dataset", 7],
+    ["Ai4Privacy", "develops", "Dataset", 7]
+]

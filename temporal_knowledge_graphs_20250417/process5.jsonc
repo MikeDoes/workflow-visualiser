@@ -1,0 +1,47 @@
+[
+    // Timestep 0: Tables and Attributes Representation
+["urls", "contains", "id", 0],
+["urls", "contains", "url", 0],
+["urls", "contains", "title", 0],
+["urls", "contains", "visit_count", 0],
+["urls", "contains", "typed_count", 0],
+["urls", "contains", "last_visit_time", 0],
+["urls", "contains", "hidden", 0],
+["visit_source", "contains", "id", 0],
+["visit_source", "contains", "source", 0],
+                                                                                            ["visits", "contains", "id", 0],
+["visits", "contains", "url", 0],
+["visits", "contains", "visit_time", 0],
+["visits", "contains", "from_visit", 0],
+["visits", "contains", "transition", 0],
+["visits", "contains", "segment_id", 0],
+["visits", "contains", "visit_duration", 0],
+["visits", "contains", "incremented_omnibox_typed_score", 0],
+["visits", "contains", "opener_visit", 0],
+["visits", "contains", "originator_cache_guid", 0],
+["visits", "contains", "originator_visit_id", 0],
+["visits", "contains", "originator_from_visit", 0],
+["visits", "contains", "originator_opener_visit", 0],
+["visits", "contains", "is_known_to_sync", 0],
+["visits", "contains", "consider_for_ntp_most_visited", 0],
+["visits", "contains", "external_referrer_url", 0],
+["visits", "contains", "visited_link_id", 0],
+["visits", "contains", "app_id", 0],
+                                                                                        ["visited_links", "contains", "id", 0],
+["visited_links", "contains", "link_url_id", 0],
+["visited_links", "contains", "top_level_url", 0],
+["visited_links", "contains", "frame_url", 0],
+["visited_links", "contains", "visit_count", 0],
+["history_sync_metadata", "contains", "storage_key", 0],
+["history_sync_metadata", "contains", "value", 0],
+
+// Timestep 1: Relationships Based on Foreign Keys and Indexes
+            ["visits", "references", "urls", 1],
+            
+// Timestep 2: Comparison of Usage Scenarios
+["urls", "is used in", "web history tracking", 2],
+    ["visits", "is used in", "user visit tracking", 2],
+
+// Timestep 3: Summary of Relationships
+    ["segment_usage", "shows usage of", "segments over time", 3]
+]

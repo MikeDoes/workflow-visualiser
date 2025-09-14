@@ -1,0 +1,48 @@
+[
+    // Timestep 0: Context and Systems
+    ["Mike", "has a", "communication system", 0],
+    ["Mike", "engages in", "Online Meeting Process", 0],
+    ["Online Meeting Process", "benefits", "communication system", 0],
+    
+
+    // Timestep 1: Planning and Preparation 
+    ["Mike", "identifies or receives", "meeting purpose", 1],
+    ["Mike", "identifies or receives", "meeting invite", 1],
+    ["Mike", "selects participants or receives", "participant list", 1],
+    ["Mike", "schedules meeting time or receives", "scheduled time", 1],
+    ["Mike", "creates or receives", "meeting agenda", 1],
+    ["meeting agenda", "is shared with", "participants", 1],
+
+
+    // Timestep 2: Exception Management Reschedule
+    ["participant list", "decides to", "reschedule", 2],
+    ["reschedule", "means new", "scheduled time", 2],
+    ["reschedule", "does not mean", "end of business relationship", 2],
+    ["end of business relationship", "needs to be", "mitigated", 2],
+    
+    // Timestep 5: Exception Management
+    ["Mike", "joins", "Google Meet meeting", 3],
+    ["participants", "do not join", "Google Meet meeting", 3],
+    ["Google Meet meeting", "within", "standard business delay time", 3],
+    ["standard business delay time", "within", "5 minutes", 3],
+    ["Mike", "updates", "meeting invite", 3],
+    ["meeting invite", "update", "no show", 3],
+    ["Mike", "update", "reschedule", 3],
+    ["Mike", "with the extra time improve", "meeting purpose", 3],
+
+
+    // Timestep 4: Normal Meeting
+    ["Mike", "joins", "Google Meet meeting", 4],
+    ["participants", "join", "Google Meet meeting", 4],
+
+    ["Mike", "participates in", "discussion", 4],
+    ["participants", "contribute to", "discussion", 4],
+    ["discussion", "leads to", "action items", 4],
+
+    // Timestep 4: Post-Meeting Actions
+    ["Mike", "receives or sends", "meeting minutes", 5],
+    ["meeting minutes", "include", "action items and decisions", 5],
+    ["participants", "review", "meeting minutes", 5],
+    ["Mike and participants", "execute", "action items", 5],
+    ["action items", "enhances", "communication system", 5]
+]

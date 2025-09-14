@@ -1,0 +1,25 @@
+[
+    // Timestep 0: Context and Systems
+    ["Mike", "has a", "productive system", 0],
+    ["Mike", "engages in", "Calendar Schedueling Process", 0],
+    ["Calendar Schedueling Process", "benefits", "productive system", 0],
+    
+    // Timestep 1: Gather Data
+    ["Data", "needs to be collected for", "plan", 1],
+    ["Data", "includes", "G-Calendar", 1],
+    ["Data", "includes", "previous week plan", 1],
+    ["previous week plan", "requires", "small reflection", 1],
+    ["Data", "includes", "locations", 1],
+    ["Data", "includes", "incoming requests", 1],
+    ["Data", "includes", "quartely goals", 1],
+    ["Data", "includes", "self-assement", 1],
+
+    // Timestep 2: Plan
+    ["G-Calendar", "screenshot send", "printed paper", 2],
+    
+    ["plan", "written in pencil into", "printed paper", 2],
+    ["process type", "assigned into", "G-Calendar", 2],
+    ["process type", "ensure to have", "flowcharts", 2],
+    ["process type", "ensure to have", "colored stickers", 2],
+    ["printed paper", "updates", "G-Calendar", 2]
+]

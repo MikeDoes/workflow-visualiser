@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SVG Split Viewer</title>
+    <style>
+        .container {
+            display: flex;
+            gap: 20px;
+            margin: 20px;
+        }
+        .half {
+            width: 50%;
+        }
+        
+        @media print {
+            /* Hide everything except SVGs */
+            body > *:not(.container),
+            button {
+                display: none;
+            }
+            .container {
+                display: block;
+                margin: 0;
+            }
+            .half {
+                width: 100%;
+                height: 100vh;
+            }
+            .half:first-child {
+                page-break-after: always;
+            }
+            /* Remove the last page-break to prevent empty page */
+            .half:last-child {
+                page-break-after: avoid;
+            }
+            .half svg {
+                width: 100%;
+                height: 100%;
+            }
+            @page {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="half" id="left"></div>
+        <div class="half" id="right"></div>
+    </div>
+
+    <script>
+        fetch('technicalworkflow_20241218.svg')
+            .then(response => response.text())
+            .then(svgText => {
+                document.getElementById('left').innerHTML = svgText;
+                document.getElementById('right').innerHTML = svgText;
+                
+                const leftSvg = document.querySelector('#left svg');
+                const rightSvg = document.querySelector('#right svg');
+                
+                const fullWidth = leftSvg.viewBox.baseVal.width;
+                const height = leftSvg.viewBox.baseVal.height;
+                
+                leftSvg.setAttribute('viewBox', `0 0 ${fullWidth/2} ${height}`);
+                rightSvg.setAttribute('viewBox', `${fullWidth/2} 0 ${fullWidth/2} ${height}`);
+            });
+    </script>
+</body>
+</html>

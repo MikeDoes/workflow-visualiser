@@ -1,0 +1,20 @@
+[
+    ["Unstructured Data", "involves", "PII-inclusive Unstructured Data Handling Process", 0],
+    ["PII-inclusive Unstructured Data Handling Process", "is", "costly due to regulation and trust", 0],
+    ["Unstructured Data", "involves", "PII-Free Data Handling Process", 0],
+    ["PII-inclusive Unstructured Data Handling Process", "converted by", "PII Masking Process", 0],
+    ["PII Masking Process", "into", "PII-Free Data Handling Process", 0],
+    ["Source Text", "PII Masking Process", "Privacy Mask", 1],
+    ["Privacy Mask", "is a list of", "Entities", 1],
+    ["Entities", "have", "start position in Source Text", 1],
+    
+    ["Entities", "have", "end position in Source Text", 1],
+    
+    ["Entities", "have", "Label", 1],
+    ["Entities", "have", "Value in Source Text", 1],
+    
+    ["Source Text", "input to", "Masked Text Placeholder Function", 2],
+    ["Privacy Mask", "input to", "Masked Text Placeholder Function", 2],
+    ["Masked Text Placeholder Function", "output", "Masked Text", 2],
+    ["Masked Text", "does not contain", "Value in Source Text", 2]                    
+]

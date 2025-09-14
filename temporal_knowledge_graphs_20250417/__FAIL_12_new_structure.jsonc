@@ -1,0 +1,26 @@
+[
+    // Timestep 0: Motivation
+    {
+        "title": "Real Estate Management - Motivation",
+        "data": [
+            ["RE Management", "has", "tenant contracts", 0],
+            ["RE Management", "needs", "upgrades", 0],
+            ["upgrades", "improve", "efficiency", 0],
+            ["upgrades", "reduce", "communication confusion", 0],
+            ["upgrades", "do not compromise", "independence", 0]
+        ]
+    },
+    
+    // Timestep 1: Existing Process and Limitations
+    {
+        "title": "Existing Process and Limitations",
+        "data": [
+            ["existing contract management process", "stores", "tenant contracts", 1],
+            ["existing contract management process", "stored in", "pdf format", 1],
+            ["pdf format", "difficult to", "search", 1],
+            ["pdf format", "difficult to", "share", 1],
+            ["pdf format", "difficult to", "track", 1],
+            ["pdf format", "difficult to", "control permissions", 1]
+        ]
+    }
+]

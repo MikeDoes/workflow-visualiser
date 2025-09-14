@@ -1,0 +1,26 @@
+[
+    // Timestep 0: Motivation for this process
+    ["Client", "has", "businesses", 0],
+    ["Client", "is based", "CH", 0],
+    ["Client", "is based", "UAE", 0],
+    ["Client", "unstructured", "income", 0],
+
+    ["businesses", "include", "Startup", 1],
+    ["Startup", "registered", "US C Corp", 1],
+    ["Startup", "income", "Royalties", 1],
+
+    ["Startup", "has", "desired income", 1],
+    ["Startup", "income", "more royalties", 1],
+    ["Startup", "would like to include", "Project Based Revenue", 1],
+    ["Startup", "would like to include", "Hourly income", 1],
+    ["Startup", "would like to include", "Re-occuring Digital Service Revenues", 1],
+    ["Startup", "would like to include", "grants", 1],
+
+    ["business", "include", "AI Agency", 2],
+    ["AI Agency", "registered", "Corp AG in CH", 2],
+    ["AI Agency", "receives", "hourly contract work", 2],
+    ["AI Agency", "would like to include", "Project Based Revenue", 2],
+    ["AI Agency", "would like to include", "Hourly income", 2],
+    ["AI Agency", "would like to include", "Re-occuring Digital Service Revenues", 2],
+    ["AI Agency", "would like to include", "grants", 2]
+]

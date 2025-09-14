@@ -1,0 +1,34 @@
+[
+    ["Michael", "starts", "Computer", 0],
+    ["Michael", "logs start time on", "Computer", 0],
+    ["Michael", "cleans", "physical workspace", 0],
+    ["Michael", "cleans", "digital workspace", 0],
+
+    ["Michael", "opens", "Text Editor", 1],
+    ["Michael", "opens", "Messaging Channels", 1],
+    ["Michael", "opens", "Jupyter Notebook", 1],
+    ["Michael", "opens", "Ticket Management Application", 1],
+    ["Michael", "updates strategy in", "Text Editor", 1],
+    
+    ["Michael", "collects", "Dataset", 2],
+    ["Michael", "creates", "Prompts", 2],
+    ["Michael", "executes", "Prompts", 3],
+    
+    ["Michael", "evaluates", "Dataset", 4],
+    ["Michael", "evaluates", "Prompts", 4],
+    ["Michael", "compares", "Prompts and Dataset", 4],
+    
+    ["Michael", "exports", "Results", 5],
+    ["Michael", "creates", "Documentation", 5],
+    ["Michael", "updates", "Messaging Channels", 5],
+    
+    ["Michael", "closes", "Jupyter Notebook", 6],
+    ["Michael", "closes", "Messaging Channels", 6],
+    ["Michael", "logs time on", "Computer", 6],
+
+
+    ["Michael", "cleans", "physical workspace", 7],
+    ["Michael", "cleans", "digital workspace", 7],
+    ["Michael", "closes", "Text Editor", 8],
+    ["Michael", "shuts down", "Computer", 8]
+]

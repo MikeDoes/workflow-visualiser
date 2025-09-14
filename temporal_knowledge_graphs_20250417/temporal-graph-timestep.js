@@ -23,7 +23,7 @@
     }
 
     generateMermaidDiagram() {
-        /* ---------- Mermaid init block: 36px with !important ---------- */
+        /* ---------- Mermaid init block: 36 px with !important ---------- */
         const initCSS = `%%{init:{
   "themeCSS": ".node text{font-size:36px !important;} .edgeLabel text{font-size:36px !important;}"
 }}%%`;
@@ -55,8 +55,6 @@
         const global=unique.map(o=>{
             const k=`${o.s}|${o.r}|${o.t}`;return {...o,...firstOcc[k]};
         }).sort((a,b)=>a.ts===b.ts? a.seq-b.seq : a.ts-b.ts);
-        
-        // **FIXED HERE**: The bug from before was a typo in this line.
         const orderIdx={}; global.forEach((o,i)=>orderIdx[`${o.s}|${o.r}|${o.t}`]=i);
 
         /* ---------- build diagram ---------- */
@@ -72,10 +70,7 @@ direction LR
         const activeNodes=new Set();
 
         unique.forEach(({s,r,t})=>{
-            const k=`${s}|${r}|${t}`;
-            // **RESTORED**: Using original logic for node IDs.
-            const sId=s.replace(/\s+/g,'');
-            const tId=t.replace(/\s+/g,'');
+            const k=`${s}|${r}|${t}`, sId=s.replace(/\s+/g,''), tId=t.replace(/\s+/g,'');
             const active=(this._timestep==='summary')||times[k].includes(this._timestep);
 
             let lb=r, sq, stp;
@@ -91,8 +86,7 @@ direction LR
                     (this._timestep==='summary' && orderIdx[k]===this._cursorIndex) ||
                     (this._timestep!=='summary' && sq-1===this._cursorIndex)
                 );
-            
-            // **RESTORED**: Using original logic for creating nodes and links.
+
             if(active){
                 code += `    ${sId}[${s}] -->|${lb}| ${tId}[${t}]\n`;
                 activeNodes.add(s); activeNodes.add(t);
@@ -109,7 +103,6 @@ direction LR
             linkIdx++;
         });
 
-        // **RESTORED**: Using original logic for hiding inactive nodes.
         allNodes.forEach(n=>{
             if(!activeNodes.has(n)){
                 nodeStyle+=`    style ${n.replace(/\s+/g,'')} fill:#ffffff,stroke:#ffffff,color:#ffffff\n`;
@@ -118,11 +111,8 @@ direction LR
 
         return code + nodeStyle + linkStyle + 'end\n';
     }
-    
-    // **RESTORED**: Using original, simple render method.
+
     render() { this.textContent = this.generateMermaidDiagram(); }
 }
 
 customElements.define('temporal-graph-timestep', TemporalGraphTimestep);
-
-/* All rights reserved Michael Anthony  */

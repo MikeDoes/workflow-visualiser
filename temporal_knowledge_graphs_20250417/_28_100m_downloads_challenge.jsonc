@@ -1,0 +1,14 @@
+[
+    ["challenge", "could be", "win", 0],
+    ["challenge", "could be", "fail", 0],
+    ["win", "defined by", "100m downloads", 1],
+    ["fail", "defined by", "new day without new post", 1],
+    ["fail", "has", "consequences", 2],
+    ["consequences", "means", "delete social media account", 2],
+    ["consequences", "means", "reset download counter to 0", 2],
+    
+    ["win", "has", "prize", 3],
+    ["prize", "is", "the journey", 3],
+    ["prize", "is", "collaboration", 3],
+    ["prize", "is", "impact", 3]
+]

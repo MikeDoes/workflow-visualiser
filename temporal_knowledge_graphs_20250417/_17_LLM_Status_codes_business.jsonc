@@ -1,0 +1,61 @@
+[
+    // Step 0: Motivation
+    ["LLM Status Codes", "is a", "project", 0],
+    ["LLM Status Codes", "improves process", "growth in AI processes globbally", 0],
+    ["LLM Status Codes", "is", "collaborative", 0],
+    ["LLM Status Codes", "generates", "revenue", 0],
+
+    // Step 1: Laying out the entities Technical explanation
+    //["Entities", "include", "Large Language Model", 1],
+    //["Entities", "include", "Natural Humans", 1],
+    ["Natural Humans", "engage", "LLM - Human communication", 1],
+    ["Large Language Model", "engage", "LLM - Human communication", 1],
+
+    // Step 2: Messages data structure, + Business people
+    //["LLM - Human communication", "contains", "Messages - Data-Structure", 2],
+    ["LLM - Human communication", "contains", "Requests", 2],
+    ["LLM - Human communication", "contains", "Completions", 2],
+    ["Requests", "are", "unstructured text", 2],
+    ["Completions", "are", "unstructured text", 2],
+    ["unstructured text", "needs to be", "evaluate/understand/view", 2],
+    ["unstructured text", "difficult to quantitatively", "evaluate/understand/view", 2],
+    ["evaluate/understand/view", "is important to", "Managers", 2],
+    ["evaluate/understand/view", "is important to", "Prompt Engineers", 2],
+    ["Prompt Engineers", "improve", "LLM - Human communication", 2],
+
+    // Step 3:
+    ["LLM Status Codes", "improves quantitative", "evaluate/understand/view", 3],
+    ["evaluate/understand/view", "is key tool to decide", "budget", 3],
+    ["Managers", "decide", "budget", 3],
+    ["Managers", "focus on", "ROI", 3],
+    ["Managers", "focus on", "Reducing costs", 3],
+    
+    ["budget", "drive", "startup sales", 3]
+
+    // API
+    // Data processing
+    // Platform
+    // Php Admin
+    // Admin panel
+    // Schema
+    // Observer
+    // Vision
+    // Human Review Loop
+
+    // Step #1: Determine category of errors to make sure it's clean. Bad versions.
+    // Step #2: Start the labels
+    // Categories based on who is to blame? Clients, OpenAI, Prompt Engineer, Process Code, LLM Code (Unauthorised use-case vs. Rephrase vs. moderation), Asking to do unauthorised codes. API talking, 
+    // Focus: Text
+    // Outcomes
+    // Agent status codes
+
+    // Step #1: Iterative Loop
+
+    // Clustering errors with  LLMs
+
+    // Customer Support
+    // Email Communication
+    // Coding
+
+    // Quarterly reports
+]

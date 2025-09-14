@@ -1,0 +1,70 @@
+[
+    // Timestep 0: Motivation for this process
+    ["Michael", "engages", "Financial Checkup Process 20241217", 0],
+    ["Michael", "has", "financial system", 0],
+    ["Financial Checkup Process 20241217", "improves", "financial system", 0],
+    
+
+    // Timestep 1: Information Collection: Receipts
+    ["financial system", "has", "operating accounts", 1],
+    ["operating accounts", "have", "financial documents", 1],
+    
+    ["financial documents", "include", "physical receipts", 1],
+    ["physical receipts", "recorded into", "Digital Mike", 1],
+    ["physical receipts", "stored into", "envelopes", 1],
+    ["envelopes", "recorded into", "Digital Mike", 1],
+    
+    ["financial documents", "include", "bank portal exports", 1], 
+    ["bank portal exports", "have", "account balance", 1],
+    ["account balance", "recorded into", "Digital Mike", 1],
+    ["bank portal exports", "have", "asset value", 1],
+    ["asset value", "recorded into", "Digital Mike", 1],
+
+
+    ["operating accounts", "includes", "cash", 1],
+    ["cash", "gets recorded into", "Digital Mike", 1],
+    
+    ["operating accounts", "includes", "vendor credits", 1],
+    ["vendor credits", "recorded into", "Digital Mike", 1],
+    
+    ["bank portal exports", "includes", "unrecorded other financial documents including transactions from bank accounts, credit cards, interest, stocks etc...", 1],
+
+    
+    // Timestep 2: Review Accounts Receivable 
+    //(I would almost put that at number one because you need this to do the rest, but understanding where you are is important)
+    ["financial system", "has", "actionable accounts", 2],
+    ["actionable accounts", "include", "accounts receivable", 2],
+    
+    ["accounts receivable", "create", "accounts receivable observation", 2],
+    ["accounts receivable observation", "models", "Digital Mike", 2],
+    ["accounts receivable observation", "include", "invoices", 2],
+
+    ["accounts receivable observation", "include", "compensations", 2],
+    ["accounts receivable observation", "determines", "accounts receivable suggested actions", 2],
+
+    ["accounts receivable suggested actions", "create", "invoices", 2],
+    ["accounts receivable suggested actions", "create", "compensations", 2],
+    ["accounts receivable suggested actions", "create", "AR admin tasks", 2],
+
+
+
+    // Timestep 3: Review Accounts Payables / Doable
+    ["actionable accounts", "has", "accounts payable", 3],
+    ["accounts payable", "create", "accounts payable observation", 3],
+    ["accounts payable observation", "models", "Digital Mike", 3],
+    ["accounts payable observation", "include", "bills", 3],
+    ["accounts payable observation", "include", "subscriptions", 3],
+    
+    ["accounts payable observation", "determines", "accounts payable suggested actions", 3],
+    ["accounts payable suggested actions", "pay", "bills", 3],
+    ["accounts payable suggested actions", "cancels", "unessessary subscriptions", 3],
+    ["accounts payable suggested actions", "cancels", "AP admin tasks", 3],
+
+    // Timestep 4: Data + Strategy
+    ["Digital Mike", "has", "data", 4],
+    ["data", "builds", "strategy", 4],
+    ["strategy", "advises", "actions", 4],
+    ["actions", "benefit", "financial system", 4]
+    
+    
+]

@@ -1,0 +1,43 @@
+// Technical Workflow: 1.0
+[   
+    // Step 0: Motivation for dataset generation workflow
+    ["Dataset", "composed of", "Use-cases", 0],
+    ["Dataset", "composed of", "Label Set", 0],
+    ["Dataset", "composed of", "Entries", 0],
+    ["Dataset", "composed of", "Locales", 0],
+
+    ["Entries", "include", "Unmasked text - source", 0],
+    ["Entries", "include", "Masked text - target", 0],
+    ["Entries", "include", "Privacy Mask", 0],
+
+    // Step 1: Orchestration Use-Casse
+    ["Use-cases", "contain", "document admin types", 1],
+    ["Use-cases", "contain", "document file types", 1],
+    ["Use-cases", "contain", "communication styles", 1],
+    
+    ["Use-cases", "handled by", "Orchestration Module", 1],
+
+    // Step 2: Template Generator
+    ["Masked Text Template Generator", "powered by", "LLM Manager Module", 2],
+    ["Masked Text Template Generator", "powered by", "Prompt Templates", 2],
+    ["Prompt Templates", "powered by", "Label Set", 2],
+    ["Prompt Templates", "composed of", "System Prompt", 2],
+    ["Prompt Templates", "composed of", "Message Template", 2],
+    ["Prompt Templates", "composed of", "Message Examples", 2],
+    ["Message Examples", "populated versions of", "Message Template", 2],
+    
+    
+    // Step 3: Inference
+    ["Orchestration Module", "creates", "prompt parameters", 3],
+    ["prompt parameters", "creates", "inference", 3],
+    ["inference", "leads to", "Masked text - target", 3],
+    ["Masked text - target", "input", "Parsing algo for extracting structure", 3],
+    ["Parsing algo for extracting structure", "output", "Privacy Mask" , 3],
+
+    // Step 4: Synthetic Identity Mask
+    ["Label Set", "required for", "Synthetic Identity Module", 4],
+    ["Synthetic Identity Module", "inputs identities", "Placeholder Filling Algorithm", 4],
+    ["Masked text - target", "inputs", "Placeholder Filling Algorithm", 4],
+    ["Privacy Mask", "inputs", "Placeholder Filling Algorithm", 4],
+    ["Placeholder Filling Algorithm", "outputs", "Unmasked text - source", 4]
+]

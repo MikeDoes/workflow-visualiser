@@ -1,0 +1,47 @@
+[
+    // Timestep 0: Motivation
+    ["Michael", "has", "Physical System", 0],
+    ["Physical System", "requires", "Meal Process System", 0],
+    ["Michael", "engages in", "Meal Process System", 0],
+
+
+    // Timestep 1: Motivation foe Eating at Home
+    ["Meal Process System", "could be", "Eating Out Process", 1],
+    ["Meal Process System", "could be", "Cooking at Home Process", 1],
+    
+    ["Eating Out Process", "Lower", "Control over Ingredients", 1],
+    ["Cooking at Home Process", "Higher", "Control over Ingredients", 1],
+    
+    ["Eating Out Process", "Worse", "Financial System", 1],
+    ["Cooking at Home Process", "Better for", "Financial System", 1],
+    
+    ["Eating Out", "Lower", "Predictability", 1],
+    ["Cooking at Home Process", "Higher", "Predictability", 1],
+
+    // Timestep 2: Eating at Home Process
+    
+    ["Cooking at Home Process", "occurs", "Kitchen - Workplace", 2],
+    ["Cooking at Home Process", "compose", "Recipes", 2],
+    ["Recipes", "contain", "Ingredients", 2],
+    ["Recipes", "compose", "Grocery Matrix", 2],
+    ["Ingredients", "compose", "Grocery Matrix", 2],
+    ["Inventory", "compose", "Grocery Matrix", 2],
+
+    // Timestep 3: Purchasing
+    ["Grocery Matrix", "dictates purchases at", "Store", 3],
+    ["Financial System", "pays", "Store", 3],
+    ["Financial System", "pays", "Store", 3],
+
+    // Timestep 4: Cooking + Clean up
+    ["Ingredients", "cooked into", "Cooking Process", 4],
+    ["Cooking Process", "meal", "Consumption Process", 4],
+    ["Consumption Process", "follows", "Clean Up Process", 4],
+
+    // Timestep 5: Clean up Process
+    ["Clean Up Process", "happens in", "Kitchen - Workplace", 5],
+    ["Kitchen - Workplace", "includes", "Pots and Pans", 5],
+    ["Kitchen - Workplace", "includes", "Stove", 5],
+    ["Kitchen - Workplace", "includes", "Sink", 5],
+    ["Kitchen - Workplace", "includes", "Table", 5],
+    ["Kitchen - Workplace", "includes", "Trash", 5]
+]

@@ -1,0 +1,22 @@
+[
+    ["respekt.live", "workflow with", "collection point", 0],
+    ["respekt.live", "assists in waste", "inventory data", 0],
+    ["respekt.live", "assists in", "communication data", 0],
+    ["collection point", "has", "manager", 0],
+    ["collection point", "has", "employee", 0],
+
+    ["respekt.live", "sends", "credentials email", 1],
+    ["credentials email", "is", "html template 01", 1],
+    ["credentials email", "is", "util function 01", 1],
+    ["credentials email", "contains", "login url", 1],
+
+    ["collection point", "clicks", "login url", 0],
+
+    ["collection point", "responds with", "inventory observation", 0],
+    ["inventory observation", "includes", "units", 0],
+    ["inventory observation", "includes", "coordination data", 0],
+    ["coordination data", "includes", "preferred datetime", 0],
+    ["preferred datetime", "for", "pickup event", 0],
+    ["respekt.live", "sends notification", "collection point", 0],
+    ["collection point", "for", "pickup event", 0]
+]

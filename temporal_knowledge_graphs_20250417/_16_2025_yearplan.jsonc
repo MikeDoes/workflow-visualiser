@@ -1,0 +1,131 @@
+[
+    // Step 0: Motivation
+    ["Michael", "engages", "2025 Plan", 0],
+    ["2025 Plan", "benefits", "Michael", 0],
+    ["SM", "discusses", "2025 Plan", 0],
+    // Step 1: Plan Composition
+    ["2025 Plan", "composed of", "Q1", 1],
+    ["2025 Plan", "composed of", "Q2", 1],
+    ["2025 Plan", "composed of", "Q3", 1],
+    ["2025 Plan", "composed of", "Q4", 1],
+    // Step 2: Q1
+    ["Q1", "includes", "skills", 2],   
+    ["skills", "include", "AI technical development", 2], 
+    ["skills", "include", "booking hours", 2], 
+    ["skills", "include", "budget management", 2], 
+    ["skills", "include", "AI Product Management", 2],
+    ["skills", "include", "license management", 2], 
+
+    ["Q1", "includes", "type of gains", 2],
+    ["type of gains", "includes", "licenses", 2],
+    ["type of gains", "includes", "hourly work - vendor bookable", 2],
+    ["type of gains", "includes", "Monthly subscriptions", 2],
+
+    ["Q1", "includes", "organisations", 2],   
+    ["organisations", "include 20 hours per week", "Pinterest", 2], 
+    ["organisations", "include", "AiSuisse", 2],
+    ["organisations", "include", "Ai4Privacy", 2], 
+    ["Ai4Privacy", "owned by", "AiSuisse", 2], 
+    ["organisations", "include", "HighlighterAI", 2], 
+    ["organisations", "include", "Swiss Government", 2], 
+
+    ["Q1", "includes", "locations", 2],   
+    ["locations", "primary", "Delemont", 2],
+    ["locations", "travel locations", "Lugano", 2],
+    ["locations", "travel locations", "Spain", 2],
+    ["locations", "travel locations", "Zurich", 2],
+    ["locations", "travel locations", "Paris", 2],
+    ["locations", "travel locations", "London", 2],
+    ["locations", "travel locations", "Abu Dhabi", 2],
+
+    // Step 3: Q2
+    ["Q2", "includes", "skills", 3],   
+    ["skills", "include", "AI technical development", 3], 
+    ["skills", "include", "AI Product Management", 3],
+    ["skills", "include", "license management", 3], 
+    ["skills", "include", "social media", 3], 
+    ["skills", "include", "public speaking", 3], 
+    ["skills", "include", "people agreement", 3], 
+    ["skills", "include", "leadership / vision", 3], 
+    ["skills", "include", "startup fundraising", 3], 
+
+    ["Q2", "includes", "type of gains", 3],
+    ["type of gains", "includes", "licenses", 3],
+    ["type of gains", "includes", "stipend", 3],
+    ["type of gains", "includes", "Monthly subscriptions", 3],
+    ["type of gains", "includes", "investment into organisation - primary developer", 3],
+
+    ["Q2", "includes", "organisations", 3],   
+    ["organisations", "include", "Entrepreneur First", 3], 
+    ["organisations", "include - without too much public mentions", "Ai4Privacy", 3], 
+    ["organisations", "include", "HighlighterAI", 3], 
+    ["HighlighterAI", "transfer to", "Entrepreneur First", 3], 
+    ["organisations", "include", "Swiss Government", 3], 
+
+    ["Q2", "includes", "locations", 3],   
+    ["locations", "primary", "Delemont", 3],
+    ["locations", "significant", "Paris", 3],
+    ["locations", "travel locations", "London", 3],
+    ["locations", "travel locations - wedding", "Lugano", 3],
+    ["locations", "travel locations", "St. Tropez", 3],
+
+    // Step 4: Q3
+    ["Q3", "includes", "skills", 4],   
+    ["skills", "include", "AI technical development", 4], 
+    ["skills", "include", "AI Product Management", 4],
+    ["skills", "include", "license management", 4], 
+    ["skills", "include", "social media", 4], 
+    ["skills", "include", "public speaking", 4], 
+    ["skills", "include", "people agreement", 4], 
+    ["skills", "include", "leadership / vision", 4], 
+    ["skills", "include", "startup fundraising", 4], 
+
+    ["Q3", "includes", "type of gains", 4],
+    ["type of gains", "includes", "licenses", 4],
+    ["type of gains", "includes", "Monthly subscriptions", 4],
+    ["type of gains", "includes", "investment into organisation - primary developer", 4],
+    ["type of gains", "includes", "capital gains", 4],
+
+
+    ["Q3", "includes", "organisations", 4],   
+    ["organisations", "include", "Entrepreneur First", 4], 
+    ["organisations", "include", "Ai4Privacy", 4], 
+    ["organisations", "include", "HighlighterAI", 4], 
+    ["organisations", "include", "Swiss Government", 4], 
+
+    ["Q3", "includes", "locations", 4],   
+    ["locations", "primary", "Delemont", 4],
+    ["locations", "significant", "San Fransisco", 4],
+    ["locations", "significant", "London", 4],
+    ["locations", "significant", "Paris", 4],
+
+    // Step 5: Q4
+    ["Q4", "includes", "skills", 5],   
+    ["skills", "include", "AI technical development", 5], 
+    ["skills", "include", "AI Product Management", 5],
+    ["skills", "include", "license management", 5], 
+    ["skills", "include", "social media", 5], 
+    ["skills", "include", "public speaking", 5], 
+    ["skills", "include", "people agreement", 5], 
+    ["skills", "include", "leadership / vision", 5], 
+    ["skills", "include", "startup fundraising", 5], 
+
+    ["Q4", "includes", "type of gains", 5],
+    ["type of gains", "includes", "licenses", 5],
+    ["type of gains", "includes", "Monthly subscriptions", 5],
+    ["type of gains", "includes", "investment into organisation primary developer", 5],
+    ["type of gains", "includes", "capital gains", 5],
+
+
+    ["Q4", "includes", "organisations", 5],   
+    ["organisations", "include", "Entrepreneur First", 5], 
+    ["organisations", "include", "Ai4Privacy", 5], 
+    ["organisations", "include", "HighlighterAI", 5], 
+    ["organisations", "include", "Swiss Government", 5], 
+
+    ["Q4", "includes", "locations", 5],   
+    ["locations", "primary", "Delemont", 5],
+    ["locations", "significant", "San Fransisco", 5],
+    ["locations", "travel locations", "St. Moritz", 5],
+    ["locations", "travel locations", "Abu Dhabi", 5]
+]

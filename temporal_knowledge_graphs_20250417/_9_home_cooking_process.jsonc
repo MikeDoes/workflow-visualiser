@@ -1,0 +1,33 @@
+[
+    // Timestep 0: Context and Systems
+    ["Michael", "has a", "physical system", 0],
+    ["Michael", "has a", "financial system", 0],
+    ["Michael", "engages in", "Home Cooking Process", 0],
+    ["Home Cooking Process", "affects", "physical system", 0],
+    ["Home Cooking Process", "affects", "financial system", 0],
+
+    // Timestep 1: Meal Planning
+    ["Michael", "decides to", "cook at home", 1],
+    ["Michael", "plans", "meals", 1],
+    ["Michael", "creates", "grocery list", 1],
+
+    // Timestep 2: Grocery Shopping
+    ["Michael", "goes to", "grocery store", 2],
+    ["Michael", "selects", "ingredients", 2],
+    ["Michael", "purchases", "groceries", 2],
+    ["grocery purchase", "affects", "financial system", 2],
+
+    // Timestep 3: Food Storage
+    ["Michael", "returns","home", 3],
+    ["Michael", "stores", "groceries", 3],
+
+    // Timestep 4: Meal Preparation
+    ["Michael", "retrieves", "ingredients", 4],
+    ["Michael", "prepares", "meal", 4],
+    ["Michael", "cooks", "meal", 4],
+
+    // Timestep 5: Consumption
+    ["Michael", "serves", "meal", 5],
+    ["Michael", "consumes", "meal", 5],
+    ["meal", "fuels", "physical system", 5]
+]

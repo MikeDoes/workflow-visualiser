@@ -1,0 +1,49 @@
+// Technical Workflow: 1.0
+// Step 0: Motivation
+[
+    ["Michael", "enganges in", "Technical Workflow 20241218", 0],
+    ["Technical Workflow 20241218", "delivers", "work", 0],
+    ["Technical Workflow 20241218","costs","time", 0],
+    ["Technical Workflow 20241218","costs","capital", 0],
+    ["organisation", "have work agreement with", "Michael", 0],
+    ["work", "benefits", "organisation", 0],
+    ["organisation", "compensates with capital", "Michael", 0],
+    
+    // Step 1: Starting ritual, meet the basic requirements
+    ["work", "needs to have log start", "time", 1],
+    ["work", "requires", "workspace", 1],
+    ["workspace", "includes", "physical workspace", 1],
+    ["physical workspace","removing","eliminating distractions", 1],
+    ["physical workspace","includes","clean desk", 1],
+    ["physical workspace","includes","professional atire", 1],
+    ["physical workspace","includes","having tea for excellence", 1],
+    
+    ["workspace", "includes", "digital workspace", 1],
+    ["digital workspace","includes","closed all windows", 1],
+    ["digital workspace","includes","folders organised", 1],
+    ["digital workspace","includes","Communication Channel", 1],
+    ["Communication Channel","must be","organised", 1],
+    
+    ["workspace", "includes", "mental workspace", 1],
+    ["mental workspace", "must be denoised with", "journal", 1],
+    
+    // Step 2: Engage with the actual work
+    ["digital workspace", "open", "day strategy", 2],
+    ["digital workspace", "open", "operational workspace", 2],
+    ["operational workspace", "includes", "task management", 2],
+    ["task management", "includes", "task", 2],
+    ["task", "must have", "technical writing", 2],
+    ["technical writing", "must have", "problem statement - motivation", 2],
+    ["technical writing", "must have", "ideations of tests", 2],
+    ["technical writing", "must have", "feature process chart", 2],
+    ["task", "define", "day strategy", 2],
+    ["day strategy", "includes", "set of actions", 2],
+    ["set of actions", "executed with", "time", 2],
+    ["set of actions", "needed to be", "backed up centrally", 2],
+    
+    // Step 3: Conclude smoothly
+    ["set of actions", "has", "outcome", 3],
+    ["outcome", "reported", "Communication Channel", 3],
+    ["workspace", "needs to be", "clean", 3],
+    ["work", "needs to have log end", "time", 3]
+    ]

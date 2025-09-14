@@ -1,0 +1,48 @@
+[
+    ["Ai4Privacy", "has", "partnership program", 0],
+    ["partnership program", "program", "Acquision Program", 0],
+
+    ["partnership program", "program", "Retention Program", 0],
+    ["partnership program", "program", "Monetization Program", 0],
+    
+    
+    ["Acquision Program", "goal", "grow the eco-system", 1],
+    
+    ["Acquision Program", "method", "open access", 1],
+    ["open access", "includes", "restricted license datasets", 1],
+    ["open access", "includes", "open source datasets", 1],
+    ["open access", "includes", "sample datasets", 1],
+    ["open access", "includes", "models - near future", 1],
+    ["open access", "includes", "p5y", 1],
+
+    ["Acquision Program", "method", "partnerships", 1],
+    ["partnerships", "includes", "collaborations calls", 1],
+    ["partnerships", "includes", "cloud providers startup programs", 1],
+    
+    ["Acquision Program", "method", "social media", 1],
+    ["Acquision Program", "method", "events", 1],
+    
+
+    ["Retention Program", "method", "discord community", 2],
+    ["Retention Program", "method", "open access", 2],
+    
+    
+
+    ["Monetization Program", "method", "licenses", 3],
+    ["Monetization Program", "method", "access", 3],
+    
+    ["licenses", "have higher value thanks to", "p5y", 3],
+    ["licenses", "for", "restricted license datasets", 3],
+    ["access", "for", "extended datasets", 3],
+    ["licenses", "for", "extended datasets", 3],
+
+    ["Monetization Program", "has", "Unexplored Monetization methods", 4],
+    ["Unexplored Monetization methods", "method", "privacy linguist services", 4],
+    ["Unexplored Monetization methods", "method", "privacy reports for datasets", 4],
+    ["Unexplored Monetization methods", "method", "model licensing", 4],
+    ["Unexplored Monetization methods", "method", "Anonymiser - SAAS Service", 4],
+    ["Unexplored Monetization methods", "method", "solution fine-tuning for their data", 4],
+    ["Unexplored Monetization methods", "method", "p5y linguist training", 4],
+    ["Unexplored Monetization methods", "method", "p5y implementation", 4]
+]
+    

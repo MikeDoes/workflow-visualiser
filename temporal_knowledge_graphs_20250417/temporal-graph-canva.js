@@ -23,15 +23,8 @@
        connectedCallback()   { document.addEventListener('keydown', this._keyHandler); }
        disconnectedCallback(){ document.removeEventListener('keydown', this._keyHandler); }
        async attributeChangedCallback(n,o,v){ if(o!==v) await this._render(); }
-       async render(kg){ 
-           this._knowledge_graph=kg;
-           if (!kg || kg.length === 0) {
-               this._maxTimestep = 0;
-           } else {
-               this._maxTimestep=Math.max(...kg.map(r=>r[3]));
-           }
-           await this._render(); 
-       }
+       async render(kg){ this._knowledge_graph=kg;
+           this._maxTimestep=Math.max(...kg.map(r=>r[3])); await this._render(); }
    
        /* ---------- keyboard ---------- */
        _keyHandler(e){
@@ -70,40 +63,36 @@
            this.innerHTML='';
    
            const wrapper=document.createElement('div');
-           wrapper.className='h-full flex flex-col bg-white rounded-lg shadow-lg p-4 flex-grow overflow-hidden';
+           wrapper.className='h-[83vh] flex flex-col bg-white rounded-lg shadow-lg p-4 flex-grow overflow-hidden';
    
            const container=document.createElement('div');
            container.className=this.viewMode==='single'
                ? 'flex justify-center items-center w-full h-full'
                : 'grid grid-cols-1 md:grid-cols-2 gap-0 w-full h-full overflow-auto';
    
-           if (!this._knowledge_graph || this._knowledge_graph.length === 0) {
-               container.innerHTML = `<div class="flex items-center justify-center h-full text-gray-500">Paste TSV data and click Visualize.</div>`;
-           } else {
-               /* each real timestep */
-               for(let ts=0;ts<=this._maxTimestep;ts++){
-                   const el=document.createElement('temporal-graph-timestep');
-                   el.data={
-                       knowledge_graph:this._knowledge_graph,
-                       timestep:ts,
-                       cursorIndex:(this.viewMode==='single' && ts===this.currentTimestep) ? this._cursorIndex : -1
-                   };
-                   if(this.viewMode==='single') el.style.display = ts===this.currentTimestep ? 'flex':'none';
-                   container.appendChild(el);
-               }
-       
-               /* summary page */
-               const summary=document.createElement('temporal-graph-timestep');
-               summary.data={
+           /* each real timestep */
+           for(let ts=0;ts<=this._maxTimestep;ts++){
+               const el=document.createElement('temporal-graph-timestep');
+               el.data={
                    knowledge_graph:this._knowledge_graph,
-                   timestep:'summary',
-                   cursorIndex:(this.viewMode==='single' && this.currentTimestep===this._maxTimestep+1)
-                                ? this._cursorIndex : -1
+                   timestep:ts,
+                   cursorIndex:(this.viewMode==='single' && ts===this.currentTimestep) ? this._cursorIndex : -1
                };
-               if(this.viewMode==='single')
-                   summary.style.display = this.currentTimestep===this._maxTimestep+1 ? 'flex':'none';
-               container.appendChild(summary);
+               if(this.viewMode==='single') el.style.display = ts===this.currentTimestep ? 'flex':'none';
+               container.appendChild(el);
            }
+   
+           /* summary page */
+           const summary=document.createElement('temporal-graph-timestep');
+           summary.data={
+               knowledge_graph:this._knowledge_graph,
+               timestep:'summary',
+               cursorIndex:(this.viewMode==='single' && this.currentTimestep===this._maxTimestep+1)
+                            ? this._cursorIndex : -1
+           };
+           if(this.viewMode==='single')
+               summary.style.display = this.currentTimestep===this._maxTimestep+1 ? 'flex':'none';
+           container.appendChild(summary);
    
            wrapper.appendChild(container);
            this.appendChild(wrapper);
@@ -162,15 +151,13 @@
    
        _updateNavState(){
            const total=this._maxTimestep+2;
-           const noData = !this._knowledge_graph || this._knowledge_graph.length === 0;
-   
-           if(this.viewMode==='all' || noData){
+           if(this.viewMode==='all'){
                this._prevB.disabled=this._nextB.disabled=true;
-               if(this._indWrap) this._indWrap.querySelectorAll('button').forEach(b=>b.disabled=true);
+               this._indWrap.querySelectorAll('button').forEach(b=>b.disabled=true);
            } else {
                this._prevB.disabled = this.currentTimestep===0;
                this._nextB.disabled = this.currentTimestep===total-1;
-               if (this._indWrap) this._indWrap.querySelectorAll('button').forEach((b,i)=>{
+               this._indWrap.querySelectorAll('button').forEach((b,i)=>{
                    b.disabled=false;
                    if(i===this.currentTimestep){
                        b.classList.replace('bg-[#C5C5C5]','bg-[#8590F8]');
@@ -213,5 +200,4 @@
    }
    
    customElements.define('temporal-graph-canva', TemporalGraphCanva);
-
-/* All rights reserved Michael Anthony 2025 */
+   

@@ -1,0 +1,90 @@
+[
+    // Motivation: Timestep 0 -> Traction + Capital
+    // Entities: Timestep 1 
+    // Introduce the split idea for entreprise: OPII vs. EPII
+    // Introduce the different types of licenses currently
+    // Step 0: Motivation (changes depending on the presentation)
+    ["Michael", "has", "career", 0],
+    ["Michael", "has", "finances", 0],
+    ["Michael", "has", "reputation", 0],
+    ["Michael", "has", "relations", 0],
+    ["Michael", "has", "personal attributes e.g. conscientious/communication", 0],
+    ["projects", "improve", "career", 0],
+    ["projects", "improve", "finances", 0],
+    ["projects", "improve", "reputation", 0],
+    ["projects", "improve", "relations", 0],
+    ["projects", "improve", "personal attributes e.g. conscientious/communication", 0],
+    ["Michael", "develops", "projects", 0],
+    ["projects", "includes main project", "Ai4Privacy", 0],
+    
+    // Gain traction through the masses
+    // Monetise on entreprise level (easier capital management)
+    // Step 1: General Philosophy: Scalable, Maximised for Impact and Minimise Costs
+    ["Ai4Privacy", "has", "mission", 1],
+    ["mission", "develop valuable", "AI Assets", 1],
+    ["AI Assets", "have optimal", "costs", 1],
+    ["AI Assets", "have", "general availability", 1],
+    ["AI Assets", "lead to", "higher impact", 1],
+    ["AI Assets", "have", "limited availability", 1],
+    ["AI Assets", "bring in", "capital", 1],
+
+    // Step 2: Licensing
+    ["AI Assets", "include", "Dataset", 2],
+    ["AI Assets", "include", "Models", 2],
+    ["AI Assets", "include", "Platforms", 2],
+    ["AI Assets", "generate", "capital", 2],
+    ["AI Assets", "includes", "License", 2],
+    ["License", "varies in", "Terms", 2],
+    ["Terms", "varies in", "Transferability", 2],
+    ["Terms", "varies in", "Exclusivity", 2],
+    ["Terms", "varies in", "Commercial Usage", 2],
+    ["Commercial Usage", "includes", "Product License", 2],
+    ["Commercial Usage", "includes", "Research License", 2],
+
+    // Step 3: Eco-system
+
+    // Step 4: Sample Client Flow
+    
+
+    // Step 5: The specifics of this partnership program (V4)
+    // We have open datasets / open models. Commercial Split happpens at the different entity / labelset level
+    // No managed services platform offering still because in privacy local hosting is very much preffered.
+    
+    
+
+    ["License", "permits", "non-commercial use", 0],
+    ["License", "does not permit", "commercial uses", 0],
+    ["Data Platforms", "hosts", "Dataset", 0],
+    
+    ["Data Platforms", "promote", "Dataset", 1],
+    ["Ai4Privacy", "promotes", "Dataset", 1],
+    ["non-commercial use", "promotes", "Dataset", 1],
+    ["Commercial Entities", "see", "Dataset", 1],
+    ["Commercial Entities", "see", "use-cases", 1],
+    ["Dataset", "enables", "use-cases", 1],
+    ["use-cases", "include", "benchmarking", 1],
+    ["use-cases", "include", "models", 1],
+    ["use-cases", "include", "product integrations that are not related to privacy", 1],
+    ["use-cases", "include", "product integrations that are related to privacy", 1],
+
+    ["Commercial Entities", "inquire about", "License", 2],
+    ["License", "notice the lack of permission for", "commercial uses", 2],
+    ["Commercial Entities", "contact", "Ai4Privacy", 2],
+
+    ["Ai4Privacy", "reviews", "License", 3],
+    ["Ai4Privacy", "starts", "Decision Process for License Choice", 3],
+    ["Ai4Privacy", "clarifies to", "Commercial Entities", 3],
+    ["Ai4Privacy", "proposes", "Commercial License", 3],
+
+    ["Ai4Privacy", "creates", "Licensing Proposal", 4],
+    ["Commercial Entities", "connect with", "Procurement Department", 4],
+
+    ["Ai4Privacy", "signs", "Agreement", 5],
+    ["Commercial Entities", "sign", "Agreement", 5],
+
+    ["Commercial Entities", "pay", "Royalties", 6],
+    ["Ai4Privacy", "receives", "Royalties", 6],
+
+    ["Commercial Entities", "use", "Dataset", 7],
+    ["Ai4Privacy", "develops", "Dataset", 7]
+]
