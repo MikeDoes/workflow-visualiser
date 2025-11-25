@@ -9,8 +9,9 @@
         import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
         window.mermaid = mermaid;
         mermaid.initialize({ 
-            startOnLoad: true,
+            startOnLoad: false,
             theme: 'base',
+            flowchart: { htmlLabels: true },
             themeVariables: {
                 'primaryColor': '#ffffff',
                 'primaryTextColor': '#000000',
@@ -18,7 +19,8 @@
                 'lineColor': '#000000',
                 'secondaryColor': '#ffffff',
                 'tertiaryColor': '#ffffff',
-            }
+            },
+            themeCSS: `.nodeLabel{font-size:30px !important;} .edgeLabel{font-size:30px !important;} .label,.label span,.label p{font-size:30px !important;}`
         });
     </script>
     <style>
@@ -39,7 +41,7 @@
     </div>
 
         <script>
-       fetch('_2_technical_meetings.jsonc')
+       fetch('_22_ai4privacy_partnerships_program_v4.jsonc')
     .then(response => response.text()) // Fetch as text to handle comments
     .then(text => {
         // Remove all lines with // comments

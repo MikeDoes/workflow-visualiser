@@ -73,6 +73,7 @@
            /* each real timestep */
            for(let ts=0;ts<=this._maxTimestep;ts++){
                const el=document.createElement('temporal-graph-timestep');
+               const lbl=this.getAttribute('label-size'); if(lbl) el.setAttribute('label-size', lbl);
                el.data={
                    knowledge_graph:this._knowledge_graph,
                    timestep:ts,
@@ -84,6 +85,7 @@
    
            /* summary page */
            const summary=document.createElement('temporal-graph-timestep');
+           const lbl2=this.getAttribute('label-size'); if(lbl2) summary.setAttribute('label-size', lbl2);
            summary.data={
                knowledge_graph:this._knowledge_graph,
                timestep:'summary',
@@ -101,9 +103,21 @@
    
            /* run Mermaid only on visible diagrams */
            try {
+               /* Ensure Mermaid re-processes these nodes fresh */
+               this.querySelectorAll('.mermaid').forEach(n=>n.removeAttribute('data-processed'));
                const sel='.mermaid:not([style*="display: none"])';
                if(this.querySelector(sel)) await window.mermaid.run({querySelector:sel});
            } catch(err) { console.warn('Mermaid render warning:', err); }
+
+           /* enforce label font-size post-render for both SVG/HTML labels */
+           try {
+               const lbl=this.getAttribute('label-size') || '30px';
+               // SVG <text>
+               this.querySelectorAll('.mermaid svg text').forEach(t=>t.style.setProperty('font-size', lbl, 'important'));
+               // HTML labels inside foreignObject
+               this.querySelectorAll('.mermaid foreignObject .nodeLabel, .mermaid foreignObject .edgeLabel, .mermaid foreignObject .label span, .mermaid foreignObject .label p')
+                    .forEach(el=>el.style.setProperty('font-size', lbl, 'important'));
+           } catch(err) { /* noop */ }
        }
    
        /* ---------- navigation bar ---------- */

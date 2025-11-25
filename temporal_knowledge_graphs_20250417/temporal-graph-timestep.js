@@ -23,10 +23,6 @@
     }
 
     generateMermaidDiagram() {
-        /* ---------- Mermaid init block: 36 px with !important ---------- */
-        const initCSS = `%%{init:{
-  "themeCSS": ".node text{font-size:36px !important;} .edgeLabel text{font-size:36px !important;}"
-}}%%`;
 
         const first = this._knowledge_graph.find(r => r[3] === 0);
         const title = first ? first[2] : 'Temporal Graph';
@@ -58,8 +54,7 @@
         const orderIdx={}; global.forEach((o,i)=>orderIdx[`${o.s}|${o.r}|${o.t}`]=i);
 
         /* ---------- build diagram ---------- */
-        let code = `${initCSS}
----
+        let code = `---
 title: ${title}
 ---
 graph LR
